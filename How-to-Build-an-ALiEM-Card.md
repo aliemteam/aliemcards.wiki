@@ -1,4 +1,4 @@
-# Techinical Guide
+# How to Build an ALiEM Card
 
 This guide contains instructions on creating cards and formatting them appropriately for inclusion in the ALiEM Cards repository.
 
