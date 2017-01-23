@@ -2,6 +2,8 @@
 
 This guide contains instructions on creating cards and formatting them appropriately for inclusion in the ALiEM Cards repository.
 
+If you haven't already, please read the [Editorial Style Guide](https://github.com/aliemteam/aliemcards/wiki/Editorial-Style-Guide) and [Markdown Style Guide](https://github.com/aliemteam/aliemcards/wiki/Markdown-Style-Guide) first.
+
 ## Card structure
 
 Each ALiEM Card is a collection of text and image files, used to serve the website and eventually an external API. Browse the `demo-card` folder here or the main `cards` folder and you can get a good idea for how the cards are built.
