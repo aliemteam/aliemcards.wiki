@@ -4,7 +4,7 @@ If you haven't already, please read the [Editorial Style Guide](https://github.c
 
 ## Card structure
 
-Each ALiEM Card is a collection of text and image files, used to serve the website and eventually an external API. Browse the `demo-card` folder here or the main `cards` folder and you can get a good idea for how the cards are built.
+Each ALiEM Card is a collection of text and image files, used to serve the website and eventually an external API. Browse the main `cards` folder and you can get a good idea for how the cards are built.
 
 ## Build a Card
 
