@@ -4,7 +4,7 @@ Thank you for your interest in contributing to ALiEM Cards. This is a big (and e
 
 We have written several short guides to help clarify ALiEM Cards requirements. The first two are important for any submissions or contributions. The others are useful where applicable.
 
-1. [Editorial Style Guide](Editorial-Style-Guide.md)
-2. [Markdown Style Guide](Markdown-Style-Guide.md)
-3. [How to Build an ALiEM Card](How-to-Build-an-ALiEM-Card.md)
-4. [Tutorials](Tutorial.md)
+1. [Editorial Style Guide](Editorial-Style-Guide)
+2. [Markdown Style Guide](Markdown-Style-Guide)
+3. [How to Build an ALiEM Card](How-to-Build-an-ALiEM-Card)
+4. [Tutorials](Tutorial)
