@@ -37,6 +37,8 @@ With that vocabulary in mind, here is an generic example scenario for working wi
 
 We cover the specifics of how to do this in the [Editing a Card tutorial](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card).
 
+If you want to learn more, :octocat: GitHub has [a tutorial on this workflow](https://guides.github.com/introduction/flow/) as well.
+
 # Tutorials
 
 - [Editing a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card)
