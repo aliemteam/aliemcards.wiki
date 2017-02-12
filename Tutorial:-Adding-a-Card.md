@@ -46,6 +46,74 @@ The rest of the process is just like the pull request we made in the [Editing a 
 
 ### Create a New Fork
 
+First, login to [GitHub](https://www.github.com). Then go the the [ALiEMCards repository](https://github.com/aliemteam/aliemcards).
+
+In the upper right hand corner, there is a `fork` button/badge.
+
+![](images/add-card5.png)
+
+Click that button and GitHub will make a fork of the ALiEMCards repository in your account! After the :fork_and_knife: fork animation goes away, you will be taken directly to your fork of the ALiEMCards repository. You can be sure by taking a look at the repository title:
+
+![](images/add-card6.png)
+
+Notice that the repo name begins with my user name. And below that, GitHub informs us that this repo was forked from the `aliemteam/aliemcards` repo. 
+
+Nice. Now we all have an up to date fork of the **aliemteam/aliemcards** repo.
+
+## 2. Adding your Card Folder
+
+Forking the repository was the hardest step. To this whole process. So let's get along with it.
+
+Click on the `cards` folder. In the upper right hand corder their is an `upload files` button.
+
+![](images/add-card7.png)
+
+Click that. Now adding your new card folder to the repository is as simple as drag-and-drop.
+
+![](images/add-card8.png)
+
+Drag your new card folder to the designated area in the middle. *I have had trouble with the Safari browser on Mac not working for this function. Chrome works fine.*
+
+![](images/add-card9.png)
+
+Now we are just building a new commit, just like when we editted a card. Write a meaningful commit message. You also have the option to commit to your master branch or a new branch. That is up to you, but generally, commiting to your master branch will be fine. Then click the `Commit Changes` button. 
+
+You will be taken back to the main repo page.
+
+Notice the new meassage:
+
+![](images/add-add-card10.png)
+
+It shows the commit messge from your last commit. It also states `this branch is one commit ahead of alieamteam:master`. GitHub knows you've made a commit to your fork that puts you ahead of the repo you forked from. Very smart!
+
+Let's incorporate the changes in our fork to the `aliemteam/aliemcards` repo.
+
+## 3. Create a Pull Request
+
+Click the `Pull Request` Tab. Now click the green `New pull request` button.
+
+:octocat: GitHub, again, has a good idea of what we want to do. Let's look at the default pull request it creates:
+
+![](images/add-add-card11.png)
+
+The default pull request uses the `aliemteam/aliemcards` repo as the base fork, and your repo as the head fork. This screen shows the commits from your repo that will make up the pull request. We only have one commit, the card folder we added, but you could make a series of changes and use the same workflow. This screen also shows you the differences between your fork and the main fork. Very easy to compare changes. Nice. Thank you, :octocat: GitHub.
+
+This screen looks good. It shows the new folder and card.md file that we added. 
+
+Simply click the green `Create pull request` button and you will again create a pull request, just like editing a card in the previous tutorial. However, instead of making a new branch on the main repo and requesting that branch be merged with the main repo, this time, we've made your own fork and the changes are being pulled from your fork!
+
+This is cool.
+
+You can continue to make changes and edits to your own fork of the main repo and use pull requests to get those changes pulled into the main repo.
+
+Look at that. You came to add to this fabulous FOAMED resource and now you're a :octocat: GitHub wizard. :tada:
+
+Well done.
+
+
+
+
+
 
 
 
