@@ -64,11 +64,7 @@ Nice. Now we all have an up to date fork of the **aliemteam/aliemcards** repo.
 
 Forking the repository was the hardest step. To this whole process. So let's get along with it.
 
-Click on the `cards` folder. In the upper right hand corder their is an `upload files` button.
-
-![](images/add-card7.png)
-
-Click that. Now adding your new card folder to the repository is as simple as drag-and-drop.
+Click on the `cards` folder. In the upper right hand corder there is an `upload files` button. Click that. Now adding your new card folder to the repository is as simple as drag-and-drop.
 
 ![](images/add-card8.png)
 
@@ -82,7 +78,7 @@ You will be taken back to the main repo page.
 
 Notice the new meassage:
 
-![](images/add-add-card10.png)
+![](images/add-card10.png)
 
 It shows the commit messge from your last commit. It also states `this branch is one commit ahead of alieamteam:master`. GitHub knows you've made a commit to your fork that puts you ahead of the repo you forked from. Very smart!
 
@@ -94,7 +90,7 @@ Click the `Pull Request` Tab. Now click the green `New pull request` button.
 
 :octocat: GitHub, again, has a good idea of what we want to do. Let's look at the default pull request it creates:
 
-![](images/add-add-card11.png)
+![](images/add-card11.png)
 
 The default pull request uses the `aliemteam/aliemcards` repo as the base fork, and your repo as the head fork. This screen shows the commits from your repo that will make up the pull request. We only have one commit, the card folder we added, but you could make a series of changes and use the same workflow. This screen also shows you the differences between your fork and the main fork. Very easy to compare changes. Nice. Thank you, :octocat: GitHub.
 
