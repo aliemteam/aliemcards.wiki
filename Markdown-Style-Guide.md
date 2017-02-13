@@ -48,10 +48,10 @@ Basic formatting such as **bold** and *italic* text follows standard Markdown fo
 
 Common formatting used in the cards include:
 
-- bold text
-- italic text
-- unordered lists
-- ordered lists
+- Bold text
+- Italic text
+- Unordered lists
+- Ordered lists
 
 # Tables
 Tables are formatted using [Github-flavored Markdown](https://help.github.com/articles/organizing-information-with-tables/). Tables that cannot be easily and clearly formatted using this method should be avoided.
