@@ -43,3 +43,4 @@ If you want to learn more, :octocat: GitHub has [a tutorial on this workflow](ht
 
 - [Editing a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card)
 - [Adding a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Adding-a-Card)
+- [Building a Card](https://github.com/aliemteam/aliemcards/wiki/How-to-Build-an-ALiEM-Card)

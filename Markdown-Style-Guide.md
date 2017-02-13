@@ -5,7 +5,7 @@ ALiEM Cards are formatted in [Markdown](http://commonmark.org/help/). [Markdown]
 If you are not familiar with [Markdown](http://commonmark.org/help/), please take just a few minutes to go through the [Markdown](http://commonmark.org/help/tutorial/) I think you will find it to be a simple and intuitive way to work.
 
 # Front Matter
-All cards must contain a front matter block. This is detailed in the Technical Guide.
+All cards must contain a front matter block. This is detailed in the [How to Build a Card](https://github.com/aliemteam/aliemcards/wiki/How-to-Build-an-ALiEM-Card) Guide.
 
 # Card Titles
 All cards **must** begin with a `Header 1` containing their title.
