@@ -1,6 +1,6 @@
 # Background
 
-ALiEM Cards are the current iteration of Michelle Lin’s *Paucis Verbis Cards*. They began as Michelle’s pocket notes, containing details she wanted to access quickly. But by sharing them freely on the internet, they have grown to be a trusted point-of-care reference for Emergency Medicine providers worldwide.
+ALiEM Cards are the current iteration of Dr. Michelle Lin’s *Paucis Verbis Cards*. They began as Michelle’s pocket notes, containing details she wanted to access quickly. But by sharing them freely on the internet, they have grown to be a trusted point-of-care reference for Emergency Medicine providers worldwide.
 
 The heart and soul of these cards is there in the original name: *paucis* - few, *verbis* - words. That focus on concise, high-yield information, turned the cards into an ideal reference for a busy emergency department or a quick end-of-shift teaching session. Experienced attendings and new medical students alike, utilize the cards, albeit in different ways.
 
