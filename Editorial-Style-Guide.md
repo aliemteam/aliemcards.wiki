@@ -28,11 +28,14 @@ The art of the ALiEM Card is in selecting the topic. Some information is too bas
 
 Good topics have some of the following characteristics:
 
-
-- **Esoteric** **information that one need not memorize, but lookup when needed**. Example: *PESI Score for Pulmonary Embolism.* This is a long complex score with many exclusion criteria. It need not be memorized but accessed quickly when needed.
+- **Relevant to Emergency Medicine or Urgent Care**. This is self-explanatory.
+- **Provides a succinct answer to a concrete question**. Example: does my patient need corticosteroids for Bell's Palsy?
+- **Not a controversial topic**. Cards should focus on topics for which there is broad-based consensus.
+- **Esoteric information that one need not memorize, but lookup when needed**. Example: *PESI Score for Pulmonary Embolism.* This is a long complex score with many exclusion criteria. It need not be memorized but accessed quickly when needed.
 - **Evidence-based data on common ED complaints**. Example: *Does Your Dyspneic Patient Have CHF*. This card provides a quick summary of a comprehensive review that can aid in clinical decision making at the bedside.
-- **Brief, yet complete, summaries** **or checklists** **of core EM content.** Example: *Anaphylaxis*. This card includes information well-known by experienced ED physicians, yet is an excellent bedside teaching tool, quick reference to check for new developments, and a complete reference with many details expected of a textbook, but in concise, scannable chunks.
+- **Brief, yet complete, summaries** **or checklists** **of core EM content.** Ideally the card can be read in less than 5 minutes on shift. Example: *Anaphylaxis*. This card includes information well-known by experienced ED physicians, yet is an excellent bedside teaching tool, quick reference to check for new developments, and a complete reference with many details expected of a textbook, but in concise, scannable chunks.
 - **Summaries of topics that are not needed daily, and may only be part of the user’s peripheral knowledge.** Example: *Ankle Fractures: Lauge-Hansen Classification,* a card that details the specifics of an injury ED providers encounter regularly. Reviewing prior to calling an orthopedic consult may be beneficial.
+- **Content should be based on current data and recommendations**.
 
 This list is far from exhaustive. Use these suggestions to help choose your topic.
 
