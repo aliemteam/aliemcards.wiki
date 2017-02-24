@@ -83,8 +83,7 @@ categories:
     - Cardiovascular
     - Pharmacology
     - 'Critical Care'
-drugs: 'adenosine, diltiazem'
-litreview: 'Therapy/Broad[filter] AND (("adenosine"[MeSH Terms] OR "adenosine"[All Fields]) AND svt[All Fields])'
+pubmed: 'Therapy/Broad[filter] AND (("adenosine"[MeSH Terms] OR "adenosine"[All Fields]) AND svt[All Fields])'
 
 ---
 ```
