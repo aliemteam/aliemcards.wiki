@@ -1,4 +1,4 @@
-Just like we could edit a card through the GitHub online editor, we can also add cards to the project. If you haven't already, please read the [Editing a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card) and [Making a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Making-a-Card) tutorials. This tutorial will build on them.
+Just like we could edit a card through the GitHub online editor, we can also add cards to the project. If you haven't already, please read the [Editing a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card) and [How to Build a Card](https://github.com/aliemteam/aliemcards/wiki/How-to-Build-an-ALiEM-Card) tutorials. This tutorial will build on them.
 
 ## 1. Forking the Repository
 
