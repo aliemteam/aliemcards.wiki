@@ -71,10 +71,10 @@ Within the tick marks are three key-value pairs:
 ```
 ---
 
-title: 'Adenosine 6-12-12 Approach'
+title: Adenosine 6-12-12 Approach
 authors:
-    - 'Brian Hayes, PharmD'
-    - 'Michelle Lin, MD'
+    - Brian Hayes, PharmD
+    - Michelle Lin, MD
 created: 2012/12/06
 updates:
     - 2015/04/11
@@ -82,8 +82,8 @@ updates:
 categories:
     - Cardiovascular
     - Pharmacology
-    - 'Critical Care'
-pubmed: 'Therapy/Broad[filter] AND (("adenosine"[MeSH Terms] OR "adenosine"[All Fields]) AND svt[All Fields])'
+    - Critical Care
+pubmed: Therapy/Broad[filter] AND (("adenosine"[MeSH Terms] OR "adenosine"[All Fields]) AND svt[All Fields])
 
 ---
 ```
