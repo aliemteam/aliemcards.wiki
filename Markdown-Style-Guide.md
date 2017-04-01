@@ -21,7 +21,7 @@ All cards **must** close with a section for references. This section begins with
 ## References
 ```
 
-The header is followed by an unordered list of references. These references should include a link to the document's PubMed or DOI page as detailed in the Style Guide.
+The header is followed by an _unordered_ list of references. These references should include a link to the document's PubMed or DOI page as detailed in the Style Guide.
 
 ```
 ## References
@@ -48,10 +48,23 @@ Basic formatting such as **bold** and *italic* text follows standard Markdown fo
 
 Common formatting used in the cards include:
 
-- Bold text
-- Italic text
-- Unordered lists
-- Ordered lists
+### Bold Text
+There are options within Markdown for how to denote **strong** or **bold** text. By convention, the cards will use asterisks.
+
+```
+**this text is bold**
+```
+
+### Italic Text
+Like **bold** text, there are options withing Markdown for how to denote *emphasize* or *italic* text. By convention, the cards will use a single underscore.
+
+```
+_this text is italic_
+```
+
+### Unordered Lists
+
+### Ordered Lists
 
 # Tables
 Tables are formatted using [Github-flavored Markdown](https://help.github.com/articles/organizing-information-with-tables/). Tables that cannot be easily and clearly formatted using this method should be avoided.
