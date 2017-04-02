@@ -64,7 +64,30 @@ _this text is italic_
 
 ### Unordered Lists
 
+Lists can be written with all kinds of bullet markers. By convention, we use single dashes, followed by a single space and then the list item content. Only nested list items should be indented.
+
+```
+Unordered List
+
+- Item 1
+- Item 2
+- Item 3
+  - Item 3.1
+- Item 4
+```
+
 ### Ordered Lists
+
+Ordered lists are identical to unordered lists but use numbers and periods instead of dashes.
+
+```
+Ordered List
+
+1. Item 1
+2. Item 2
+3. Item 3
+4. Item 4
+```
 
 # Tables
 Tables are formatted using [Github-flavored Markdown](https://help.github.com/articles/organizing-information-with-tables/). Tables that cannot be easily and clearly formatted using this method should be avoided.
