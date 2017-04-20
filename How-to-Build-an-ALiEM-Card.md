@@ -24,7 +24,7 @@ Each card folder name **must**:
 3. be descriptive
 4. use only lowercase letters
 
-Within each card folder there **must** be a file named `card.md`. This is the actual text of the card, written following recommendations from the [Style Guide](STYLEGUIDE.md) and [Markdown Guide](MARKDOWNGUIDE.md).
+Within each card folder there **must** be a file named `card.md`. This is the actual text of the card, written following recommendations from the [Style Guide](Editorial-Style-Guide.md) and [Markdown Guide](Markdown-Style-Guide.md)
 
 Any image files, videos or other resources relevant to the card can be placed in this folder. Those file names must not contain spaces either.
 
