@@ -42,7 +42,7 @@ It says *there isn't anything to compare* because it is trying to create a pull 
 
 We need to reverse those!
 
-Use the little drop down menus to set the `base fork` to your repository, eg **ilovefoamed/aliemcards**, select the appropriate branch, most likely **master**. Then set the `head fork` to **aliemteam/aliemcards**, master branch. 
+Use the little drop down menus to set the `base fork` to your repository, eg **ilovefoamed/aliemcards**, select the appropriate branch, most likely **master**. Then set the `head fork` to **aliemteam/aliemcards**, master branch. You may have to click the `compare across forks` link to see the **aliemteam/aliemcards** show up as an option for the HEAD fork.
 
 Now you should see a button allowing you to make a **pull request**.
 
