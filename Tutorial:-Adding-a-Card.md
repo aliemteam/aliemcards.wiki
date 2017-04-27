@@ -1,5 +1,9 @@
 Just like we could edit a card through the GitHub online editor, we can also add cards to the project. If you haven't already, please read the [Editing a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card) and [How to Build a Card](https://github.com/aliemteam/aliemcards/wiki/How-to-Build-an-ALiEM-Card) tutorials. This tutorial will build on them.
 
+This tutorial will walk through the final process of adding your card and making a pull request to get your changes added to the main repository. There are written instructions and brief video walkthroughs if you'd rather see the steps in action.
+
+**Onward!**
+
 ## 1. Forking the Repository
 
 Unlike editing a card, adding a card requires that you work in your own fork of the main project repository. A **fork** is your own copy of the project repository. Any changes you make to your fork do not affect the main repository. But you can make a **pull request** requesting that changes in your fork be incorporated into the main repository. Woo hoo!
@@ -10,7 +14,7 @@ If you have edited a card before, you will already have a fork of the repository
 
 *If you have not edited a card before, skip ahead to the instructions for How to Fork the Repository.*
 
-Here is a video walkthrough on updating your fork:
+**Video walkthrough on updating your fork**
 
 <a href="https://youtu.be/84fm97wxwLE">![](https://img.youtube.com/vi/84fm97wxwLE/0.jpg)</a>
 
@@ -50,7 +54,7 @@ The rest of the process is just like the pull request we made in the [Editing a 
 
 ### Create a New Fork
 
-Here is a video walkthrough on creating your fork:
+**Video Walkthrough on creating a fork**
 
 <a href="https://youtu.be/bEQgU5fk0Js">![](https://img.youtube.com/vi/bEQgU5fk0Js/0.jpg)</a>
 
@@ -72,7 +76,7 @@ Nice. Now we all have an up to date fork of the **aliemteam/aliemcards** repo.
 
 Forking the repository was the hardest step. To this whole process. So let's get along with the easy stuff!
 
-Here is a video walkthrough on adding your card to your fork and making the pull request:
+**Video Walkthrough on adding a card and make a pull request**
 
 <a href="https://youtu.be/sqi63uTA-ac">![](https://img.youtube.com/vi/sqi63uTA-ac/0.jpg)</a>
 
