@@ -64,8 +64,8 @@ Within the tick marks are three key-value pairs:
 
 | Key           | Value     |
 |---------------|-----------|
-| **title**         | the title of the card, in single quotes |
-| **authors**       | a list of authors. Each author is on her/his own indented line, beginning with a hyphen, in single quotes |
+| **title**         | the title of the card |
+| **authors**       | a list of authors, each author is on her/his own indented line, beginning with a hyphen |
 | **created**       | the date the card was created, formatted `YYYY/MM/DD` |
 | **updates**       | a list of dates in reverse chronological order, formatted `YYYY/MM/DD`, list format same as **authors**, do not include the date the card was created |
 | **categories**    | a list of categories to which each card belongs. Cards can belong to more than one category. Each category is on its own indented line, beginning with a hyphen, use single quotes around names with spaces or special characters |
