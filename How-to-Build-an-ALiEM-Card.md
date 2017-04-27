@@ -3,8 +3,10 @@ This guide contains instructions on creating cards and formatting them appropria
 If you haven't already, please read the [Editorial Style Guide](https://github.com/aliemteam/aliemcards/wiki/Editorial-Style-Guide) and [Markdown Style Guide](https://github.com/aliemteam/aliemcards/wiki/Markdown-Style-Guide) first.
 
 ## Video Walkthrough
-Here is a video walkthrough of the content in this tutorial:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UwhhnLBRRxc?ecver=1" frameborder="0" allowfullscreen></iframe>
+
+There is a video walkthrough covering the content in this tutorial:
+
+<a href="https://www.youtube.com/embed/UwhhnLBRRxc?ecver=1">![](https://img.youtube.com/vi/UwhhnLBRRxc/0.jpg)</a>
 
 ## Technical Requirements
 ALiEM Cards are written in plain text files. That means using a program like Notepad (on Windows) or TextEdit (on Mac) to edit the files. Word processing programs like Microsoft Word or Apple Pages *will not work.* There are various apps for each system to let you write and preview Markdown content as well. You might also like a code editor, rather than Notepad or TextEdit. Some starting points:
