@@ -88,7 +88,6 @@ categories:
     - Cardiovascular
     - Pharmacology
     - Critical Care
-pubmed: Therapy/Broad[filter] AND (("adenosine"[MeSH Terms] OR "adenosine"[All Fields]) AND svt[All Fields])
 
 ---
 ```
