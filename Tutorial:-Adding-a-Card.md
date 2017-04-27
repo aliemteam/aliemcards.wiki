@@ -12,7 +12,7 @@ Unlike editing a card, adding a card requires that you work in your own fork of 
 
 If you have edited a card before, you will already have a fork of the repository. :thumbsup: Check out the instructions below to make sure your fork is up to date.
 
-*If you have not edited a card before, skip ahead to the instructions for How to Fork the Repository.*
+*If you have not edited a card before, skip ahead to the instructions for how to Creat a New Fork.*
 
 **Video walkthrough on updating your fork**
 
