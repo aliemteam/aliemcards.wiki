@@ -10,6 +10,10 @@ If you have edited a card before, you will already have a fork of the repository
 
 *If you have not edited a card before, skip ahead to the instructions for How to Fork the Repository.*
 
+Here is a video walkthrough on updating your fork:
+
+<a href="https://youtu.be/84fm97wxwLE">![](https://img.youtube.com/vi/84fm97wxwLE/0.jpg)</a>
+
 First, go to your GitHub Profile page. You can get there by clicking your avatar in the upper right hand corner and selecting "Your profile." Click on the **Repositories** tab to see your repositories. You should see something like this:
 
 ![](images/add-card1.png)
@@ -46,6 +50,10 @@ The rest of the process is just like the pull request we made in the [Editing a 
 
 ### Create a New Fork
 
+Here is a video walkthrough on creating your fork:
+
+<a href="https://youtu.be/bEQgU5fk0Js">![](https://img.youtube.com/vi/bEQgU5fk0Js/0.jpg)</a>
+
 First, login to [GitHub](https://www.github.com). Then go the the [ALiEMCards repository](https://github.com/aliemteam/aliemcards).
 
 In the upper right hand corner, there is a `fork` button/badge.
@@ -62,9 +70,13 @@ Nice. Now we all have an up to date fork of the **aliemteam/aliemcards** repo.
 
 ## 2. Adding your Card Folder
 
-Forking the repository was the hardest step. To this whole process. So let's get along with it.
+Forking the repository was the hardest step. To this whole process. So let's get along with the easy stuff!
 
-Click on the `cards` folder. In the upper right hand corder there is an `upload files` button. Click that. Now adding your new card folder to the repository is as simple as drag-and-drop.
+Here is a video walkthrough on adding your card to your fork and making the pull request:
+
+<a href="https://youtu.be/sqi63uTA-ac">![](https://img.youtube.com/vi/sqi63uTA-ac/0.jpg)</a>
+
+Click on the `cards` folder in your newly forked or updated repository. In the upper right hand corder there is an `upload files` button. Click that. Now adding your new card folder to the repository is as simple as drag-and-drop.
 
 ![](images/add-card8.png)
 
