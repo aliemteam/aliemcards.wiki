@@ -6,5 +6,4 @@ We have written several short guides to help clarify ALiEM Cards requirements. T
 
 1. [Editorial Style Guide](Editorial-Style-Guide)
 2. [Markdown Style Guide](Markdown-Style-Guide)
-3. [How to Build an ALiEM Card](How-to-Build-an-ALiEM-Card)
 4. [Tutorials](Tutorial)
