@@ -41,7 +41,7 @@ If you want to learn more, :octocat: GitHub has [a tutorial on this workflow](ht
 
 # Tutorials
 
-- [Editing an Existing Card](Tutorial:-Editing-a-Card)
-- [Building a Card](Tutorial:-Building-a-Card)
-- [Adding a Card](Tutorial:-Adding-a-Card)
-- [Updating Your Pull Request](Tutorial:-Updating-Your-Pull-Request)
+- [Editing an Existing Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Editing-a-Card)
+- [Building a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Building-a-Card)
+- [Adding a Card](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Adding-a-Card)
+- [Updating Your Pull Request](https://github.com/aliemteam/aliemcards/wiki/Tutorial:-Updating-Your-Pull-Request)
