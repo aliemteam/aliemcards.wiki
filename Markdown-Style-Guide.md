@@ -15,18 +15,34 @@ All cards **must** begin with a `Header 1` containing their title.
 ```
 
 # References
+
+You may use inline references where appropriate in the body of your card. Reference numbers should be denoted as follows:
+
+```
+76% of all pediatric patients will cry when you attempt otoscopy.[1]
+```
+
 All cards **must** close with a section for references. This section begins with a `Header 2` titled `References`:
 
 ```
 ## References
 ```
 
-The header is followed by an _unordered_ list of references. These references should include a link to the document's PubMed or DOI page as detailed in the Style Guide.
+The header is followed by an _unordered_ list of references if there are no inline references in your card, or an ordered list corresponding to your inline references, if you used them. These references should include a link to the document's PubMed or DOI page as detailed in the Style Guide.
 
 ```
 ## References
 
--   [Rutherford RB, Baker JD, Ernst C, Johnston KW, Porter JM, Ahn S, Jones DN. Recommended standards for reports dealing with lower extremity ischemia: revised version.J Vasc Surg. 1997 Sep;26(3):517-38.](https://www.ncbi.nlm.nih.gov/pubmed/?term=9308598)
+- [Rutherford RB, Baker JD, Ernst C, Johnston KW, Porter JM, Ahn S, Jones DN. Recommended standards for reports dealing with lower extremity ischemia: revised version.J Vasc Surg. 1997 Sep;26(3):517-38.](https://www.ncbi.nlm.nih.gov/pubmed/?term=9308598)
+```
+
+Or for a card with inline references:
+
+```
+## References
+
+1. [Rutherford RB, Baker JD, Ernst C, Johnston KW, Porter JM, Ahn S, Jones DN. Recommended standards for reports dealing with lower extremity ischemia: revised version.J Vasc Surg. 1997 Sep;26(3):517-38.](https://www.ncbi.nlm.nih.gov/pubmed/?term=9308598)
+2. etc., etc.
 ```
 
 
